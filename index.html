@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>University of Mississippi Academic Use Icons</title>
+    <meta name="description" content="A standalone academic use icon builder for Blackboard assignments.">
+    <link rel="stylesheet" href="assets/styles.css">
+    <script defer src="assets/icon-system.js"></script>
+    <script defer src="assets/icon-data.js"></script>
+    <script defer src="assets/app.js"></script>
+  </head>
+  <body>
+    <header class="app-header">
+      <div class="brand-lockup">
+        <span class="brand-mark" aria-hidden="true">UM</span>
+        <div>
+          <h1>Academic Use Icons</h1>
+          <p>University of Mississippi assignment policy builder</p>
+        </div>
+      </div>
+      <nav class="top-tabs" aria-label="Page sections">
+        <a href="#builder">Builder</a>
+        <a href="#library">Icon Library</a>
+        <a href="#blackboard">Blackboard</a>
+        <a href="#sources">Sources</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="builder" class="tool-layout" aria-label="Assignment icon builder">
+        <div class="builder-panel">
+          <div class="panel-heading">
+            <div>
+              <h2>Menu</h2>
+              <p>Select the usage rules and nuance for this assignment.</p>
+            </div>
+            <button id="resetButton" class="quiet-button" type="button" title="Return to the default menu selections">Reset</button>
+          </div>
+          <label class="assignment-field">
+            <span>Assignment name</span>
+            <input id="assignmentTitle" type="text" value="Assignment use guide" autocomplete="off">
+          </label>
+          <div id="menuList" class="menu-list"></div>
+        </div>
+
+        <div class="preview-panel">
+          <div class="panel-heading">
+            <div>
+              <h2>Blackboard Preview</h2>
+              <p>Copy the generated block into an assignment, item, or announcement.</p>
+            </div>
+            <div class="button-row">
+              <button id="copyButton" class="primary-button" type="button">Copy HTML</button>
+              <button id="downloadButton" class="secondary-button" type="button">Download</button>
+            </div>
+          </div>
+          <div class="embed-controls">
+            <div class="embed-grid">
+              <label>
+                <span>Icon source</span>
+                <select id="embedMode">
+                  <option value="data">Inline image data</option>
+                  <option value="hosted">Hosted SVG files</option>
+                  <option value="text">Text fallback</option>
+                </select>
+              </label>
+              <label id="hostedBaseWrap" hidden>
+                <span>Hosted base URL</span>
+                <input id="hostedBase" type="text" placeholder="https://yourname.github.io/um-academic-icons/">
+              </label>
+            </div>
+          </div>
+          <div id="preview" class="preview-wrap"></div>
+          <div class="snippet-wrap">
+            <label>
+              <span>Blackboard HTML</span>
+              <textarea id="snippet" spellcheck="false"></textarea>
+            </label>
+          </div>
+        </div>
+      </section>
+
+      <section id="library" class="section-band" aria-label="Icon library">
+        <div class="section-heading">
+          <div>
+            <h2>Icon Library</h2>
+            <p>Each icon has permitted, limited, required, or not permitted states.</p>
+          </div>
+        </div>
+        <div id="iconLibrary" class="library-grid"></div>
+      </section>
+
+      <section id="blackboard" class="section-band" aria-label="Blackboard package notes">
+        <div class="section-heading">
+          <div>
+            <h2>Blackboard Package</h2>
+            <p>The packaged version includes this builder, the SVG icon files, and a manifest.</p>
+          </div>
+        </div>
+        <div class="info-grid">
+          <article class="info-band">
+            <h3>GitHub Site</h3>
+            <ol>
+              <li>Upload the repository files to GitHub.</li>
+              <li>Enable GitHub Pages for the repository.</li>
+              <li>Use the Pages URL as the hosted icon base URL.</li>
+            </ol>
+          </article>
+          <article class="info-band">
+            <h3>Blackboard Shell</h3>
+            <ol>
+              <li>Upload the Blackboard zip package as an HTML package or course file.</li>
+              <li>Launch or link to the included index page.</li>
+              <li>Faculty can copy snippets from the builder into assignment text.</li>
+            </ol>
+          </article>
+          <article class="info-band">
+            <h3>Brand Review</h3>
+            <p>The icons use original artwork, no official university logo, and a red/blue academic palette. Submit through the university brand review process before campuswide publication.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="sources" class="section-band" aria-label="Sources and attribution">
+        <div class="info-band">
+          <h3>Sources and Attribution</h3>
+          <p>AI levels are adapted from the AI Assessment Scale. University color direction follows the public red and blue tradition and should be checked against official brand standards before final release.</p>
+          <div class="source-list">
+            <a href="https://aiassessmentscale.com/">AI Assessment Scale</a>
+            <a href="https://olemiss.edu/who-we-are/campus-culture-and-traditions/">Ole Miss Red and Blue</a>
+            <a href="https://olemiss.edu/marcomm/creative-services/brand-services/">Ole Miss Brand Services</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="app-footer">
+      This toolkit is an original academic-use icon system inspired by assignment policy icon practices. AIAS text is paraphrased and attributed under its published license. Review local academic integrity, accessibility, and brand requirements before distributing broadly.
+    </footer>
+  </body>
+</html>
